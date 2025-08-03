@@ -1,0 +1,12 @@
+README.md
+setup.py
+mcqgeneratorapp.egg-info/PKG-INFO
+mcqgeneratorapp.egg-info/SOURCES.txt
+mcqgeneratorapp.egg-info/dependency_links.txt
+mcqgeneratorapp.egg-info/requires.txt
+mcqgeneratorapp.egg-info/top_level.txt
+src/__init__.py
+src/mcqgenerator/MCQGenerator.py
+src/mcqgenerator/__init__.py
+src/mcqgenerator/logger.py
+src/mcqgenerator/utils.py
